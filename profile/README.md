@@ -30,9 +30,9 @@ Our student attack-harness project for SANS SEC590 explores how to build, valida
 
 These forks are unmodified upstream copies of open-source AI pentest harnesses and benchmarks, synced weekly. Code, credit, and licenses belong to the original authors. Follow each repository's upstream link for its source, documentation, and contribution process.
 
-**149** repositories · synced weekly from upstream · last sync 2026-11-30
+**154** repositories · synced weekly from upstream · last sync 2026-12-01
 
-#### Harnesses and tools · 115
+#### Harnesses and tools · 120
 
 | Repository | Upstream | ★ |
 |---|---|--:|
@@ -47,7 +47,7 @@ These forks are unmodified upstream copies of open-source AI pentest harnesses a
 | [Codex Security](https://github.com/NorseStar-Security/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | 14.5k |
 | [HexStrike AI](https://github.com/NorseStar-Security/hexstrike-ai) | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 14k |
 
-<details><summary>All 115</summary>
+<details><summary>All 120</summary>
 
 | Repository | Upstream | ★ |
 |---|---|--:|
@@ -72,6 +72,7 @@ These forks are unmodified upstream copies of open-source AI pentest harnesses a
 | [ghidra-mcp](https://github.com/NorseStar-Security/ghidra-mcp) | [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 6.4k |
 | [Cairn](https://github.com/NorseStar-Security/Cairn) | [oritera/Cairn](https://github.com/oritera/Cairn) | 6.3k |
 | [Agentic Bug Hunter](https://github.com/NorseStar-Security/Agentic-Bug-Hunter) | [awarexone/Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter) | 6.1k |
+| [ARTEX Global](https://github.com/NorseStar-Security/artex-global) | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 5.4k |
 | [METATRON](https://github.com/NorseStar-Security/METATRON) | [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON) | 4.3k |
 | [RAPTOR](https://github.com/NorseStar-Security/raptor) | [gadievron/raptor](https://github.com/gadievron/raptor) | 4.1k |
 | [VulnClaw](https://github.com/NorseStar-Security/VulnClaw) | [Netw0rkNoob/VulnClaw](https://github.com/Netw0rkNoob/VulnClaw) | 4k |
@@ -164,8 +165,12 @@ These forks are unmodified upstream copies of open-source AI pentest harnesses a
 | [Cochise](https://github.com/NorseStar-Security/cochise) | [andreashappe/cochise](https://github.com/andreashappe/cochise) | 158 |
 | [Burp MCP Server](https://github.com/NorseStar-Security/PortSwigger-mcp-server) | [PortSwigger/mcp-server](https://github.com/PortSwigger/mcp-server) | 26 |
 | [Burp MCP Server](https://github.com/NorseStar-Security/mcp-server) | [PortSwigger/mcp-server](https://github.com/PortSwigger/mcp-server) | 26 |
+| [bingo](https://github.com/NorseStar-Security/bingo) | [bingook/bingo](https://github.com/bingook/bingo) | 0 |
+| [Cyber-AutoAgent-ng](https://github.com/NorseStar-Security/Cyber-AutoAgent-ng) | [double16/Cyber-AutoAgent-ng](https://github.com/double16/Cyber-AutoAgent-ng) | 0 |
 | [CyberStrikeAI](https://github.com/NorseStar-Security/CyberStrikeAI) | [AIPentest/CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI) | 0 |
+| [mcp-security-hub](https://github.com/NorseStar-Security/mcp-security-hub) | [FuzzingLabs/mcp-security-hub](https://github.com/FuzzingLabs/mcp-security-hub) | 0 |
 | [REA](https://github.com/NorseStar-Security/rea) | [morluto/rea](https://github.com/morluto/rea) | 0 |
+| [VulnHunter (nealbridges)](https://github.com/NorseStar-Security/nealbridges-VulnHunter) | [nealbridges/VulnHunter](https://github.com/nealbridges/VulnHunter) | 0 |
 
 </details>
 
@@ -225,7 +230,7 @@ These forks are unmodified upstream copies of open-source AI pentest harnesses a
 
 </details>
 
-<p align="right"><a href="https://github.com/orgs/NorseStar-Security/repositories?type=fork">Browse all 149 forks →</a></p>
+<p align="right"><a href="https://github.com/orgs/NorseStar-Security/repositories?type=fork">Browse all 154 forks →</a></p>
 
 <p align="center"><a href="https://sec590.norsestarsecurity.com/"><img src="assets/footer.svg" width="100%" alt="SANS SEC590: Autonomous Penetration Testing: Build, Validate, and Supervise"></a></p>
 
