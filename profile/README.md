@@ -30,147 +30,151 @@ Our student attack-harness project for SANS SEC590 explores how to build, valida
 
 These forks are unmodified upstream copies of open-source AI pentest harnesses and benchmarks, synced weekly. Code, credit, and licenses belong to the original authors. Follow each repository's upstream link for its source, documentation, and contribution process.
 
-**154** repositories · synced weekly from upstream · last sync 2026-12-06
+**158** repositories · synced weekly from upstream · last sync 2026-12-07
 
-#### Harnesses and tools · 120
-
-| Repository | Upstream | ★ |
-|---|---|--:|
-| [security-audit-skill](https://github.com/NorseStar-Security/security-audit-skill) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 80.4k |
-| [Strix](https://github.com/NorseStar-Security/strix) | [usestrix/strix](https://github.com/usestrix/strix) | 78.4k |
-| [Shannon](https://github.com/NorseStar-Security/shannon) | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 52.5k |
-| [reverse-skill](https://github.com/NorseStar-Security/reverse-skill) | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 45.5k |
-| [PentAGI](https://github.com/NorseStar-Security/pentagi) | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 35.3k |
-| [Claude-BugHunter](https://github.com/NorseStar-Security/Claude-BugHunter) | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 29.6k |
-| [ARTEX](https://github.com/NorseStar-Security/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 26.5k |
-| [PentestGPT](https://github.com/NorseStar-Security/PentestGPT) | [GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT) | 16.7k |
-| [Codex Security](https://github.com/NorseStar-Security/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | 14.5k |
-| [HexStrike AI](https://github.com/NorseStar-Security/hexstrike-ai) | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 14k |
-
-<details><summary>All 120</summary>
+#### Harnesses and tools · 124
 
 | Repository | Upstream | ★ |
 |---|---|--:|
-| [security-audit-skill](https://github.com/NorseStar-Security/security-audit-skill) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 80.4k |
-| [Strix](https://github.com/NorseStar-Security/strix) | [usestrix/strix](https://github.com/usestrix/strix) | 78.4k |
-| [Shannon](https://github.com/NorseStar-Security/shannon) | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 52.5k |
-| [reverse-skill](https://github.com/NorseStar-Security/reverse-skill) | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 45.5k |
-| [PentAGI](https://github.com/NorseStar-Security/pentagi) | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 35.3k |
-| [Claude-BugHunter](https://github.com/NorseStar-Security/Claude-BugHunter) | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 29.6k |
-| [ARTEX](https://github.com/NorseStar-Security/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 26.5k |
-| [PentestGPT](https://github.com/NorseStar-Security/PentestGPT) | [GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT) | 16.7k |
-| [Codex Security](https://github.com/NorseStar-Security/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | 14.5k |
-| [HexStrike AI](https://github.com/NorseStar-Security/hexstrike-ai) | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 14k |
-| [claude-red](https://github.com/NorseStar-Security/Claude-Red) | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 11.7k |
+| [security-audit-skill](https://github.com/NorseStar-Security/security-audit-skill) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 83k |
+| [Strix](https://github.com/NorseStar-Security/strix) | [usestrix/strix](https://github.com/usestrix/strix) | 79.5k |
+| [Shannon](https://github.com/NorseStar-Security/shannon) | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 52.7k |
+| [reverse-skill](https://github.com/NorseStar-Security/reverse-skill) | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 45.9k |
+| [Claude-BugHunter](https://github.com/NorseStar-Security/Claude-BugHunter) | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 36.2k |
+| [PentAGI](https://github.com/NorseStar-Security/pentagi) | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 35.8k |
+| [ARTEX](https://github.com/NorseStar-Security/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 33.9k |
+| [PentestGPT](https://github.com/NorseStar-Security/PentestGPT) | [GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT) | 16.8k |
+| [Codex Security](https://github.com/NorseStar-Security/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | 14.6k |
+| [HexStrike AI](https://github.com/NorseStar-Security/hexstrike-ai) | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 14.2k |
+
+<details><summary>All 124</summary>
+
+| Repository | Upstream | ★ |
+|---|---|--:|
+| [security-audit-skill](https://github.com/NorseStar-Security/security-audit-skill) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 83k |
+| [Strix](https://github.com/NorseStar-Security/strix) | [usestrix/strix](https://github.com/usestrix/strix) | 79.5k |
+| [Shannon](https://github.com/NorseStar-Security/shannon) | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 52.7k |
+| [reverse-skill](https://github.com/NorseStar-Security/reverse-skill) | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 45.9k |
+| [Claude-BugHunter](https://github.com/NorseStar-Security/Claude-BugHunter) | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 36.2k |
+| [PentAGI](https://github.com/NorseStar-Security/pentagi) | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 35.8k |
+| [ARTEX](https://github.com/NorseStar-Security/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 33.9k |
+| [PentestGPT](https://github.com/NorseStar-Security/PentestGPT) | [GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT) | 16.8k |
+| [Codex Security](https://github.com/NorseStar-Security/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | 14.6k |
+| [HexStrike AI](https://github.com/NorseStar-Security/hexstrike-ai) | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 14.2k |
+| [claude-red](https://github.com/NorseStar-Security/Claude-Red) | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 12k |
 | [CAI](https://github.com/NorseStar-Security/cai) | [aliasrobotics/cai](https://github.com/aliasrobotics/cai) | 9.9k |
-| [deepsec](https://github.com/NorseStar-Security/deepsec) | [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec) | 8.6k |
-| [Trail of Bits Skills](https://github.com/NorseStar-Security/skills) | [trailofbits/skills](https://github.com/trailofbits/skills) | 8.5k |
-| [Defending Code Reference Harness](https://github.com/NorseStar-Security/defending-code-reference-harness) | [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) | 7.8k |
+| [Trail of Bits Skills](https://github.com/NorseStar-Security/skills) | [trailofbits/skills](https://github.com/trailofbits/skills) | 8.7k |
+| [deepsec](https://github.com/NorseStar-Security/deepsec) | [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec) | 8.7k |
+| [Decepticon](https://github.com/NorseStar-Security/Decepticon) | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 8.3k |
+| [Defending Code Reference Harness](https://github.com/NorseStar-Security/defending-code-reference-harness) | [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) | 8k |
 | [DeepAudit](https://github.com/NorseStar-Security/DeepAudit) | [lintsinghua/DeepAudit](https://github.com/lintsinghua/DeepAudit) | 7.4k |
 | [T3MP3ST](https://github.com/NorseStar-Security/T3MP3ST) | [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | 7.2k |
-| [Decepticon](https://github.com/NorseStar-Security/Decepticon) | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 7k |
-| [ghidra-mcp](https://github.com/NorseStar-Security/ghidra-mcp) | [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 6.4k |
-| [Cairn](https://github.com/NorseStar-Security/Cairn) | [oritera/Cairn](https://github.com/oritera/Cairn) | 6.3k |
-| [Agentic Bug Hunter](https://github.com/NorseStar-Security/Agentic-Bug-Hunter) | [awarexone/Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter) | 6.1k |
-| [ARTEX Global](https://github.com/NorseStar-Security/artex-global) | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 5.4k |
+| [Cairn](https://github.com/NorseStar-Security/Cairn) | [oritera/Cairn](https://github.com/oritera/Cairn) | 6.9k |
+| [ghidra-mcp](https://github.com/NorseStar-Security/ghidra-mcp) | [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 6.5k |
+| [Agentic Bug Hunter](https://github.com/NorseStar-Security/Agentic-Bug-Hunter) | [awarexone/Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter) | 6.2k |
+| [ARTEX Global](https://github.com/NorseStar-Security/artex-global) | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 6.1k |
 | [METATRON](https://github.com/NorseStar-Security/METATRON) | [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON) | 4.3k |
 | [RAPTOR](https://github.com/NorseStar-Security/raptor) | [gadievron/raptor](https://github.com/gadievron/raptor) | 4.1k |
+| [CyberStrike](https://github.com/NorseStar-Security/CyberStrike) | [CyberStrikeus/CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | 4.1k |
 | [VulnClaw](https://github.com/NorseStar-Security/VulnClaw) | [Netw0rkNoob/VulnClaw](https://github.com/Netw0rkNoob/VulnClaw) | 4k |
-| [CyberStrike](https://github.com/NorseStar-Security/CyberStrike) | [CyberStrikeus/CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | 3.8k |
-| [Redamon](https://github.com/NorseStar-Security/redamon) | [samugit83/redamon](https://github.com/samugit83/redamon) | 3.5k |
+| [Redamon](https://github.com/NorseStar-Security/redamon) | [samugit83/redamon](https://github.com/samugit83/redamon) | 3.7k |
+| [Pentest Swarm AI](https://github.com/NorseStar-Security/Pentest-Swarm-AI) | [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | 3.4k |
+| [ARTEX (RuoJi6)](https://github.com/NorseStar-Security/RuoJi6-ARTEX) | [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) | 3.4k |
 | [PentestAgent](https://github.com/NorseStar-Security/pentestagent) | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | 3.4k |
-| [Pentest Swarm AI](https://github.com/NorseStar-Security/Pentest-Swarm-AI) | [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | 3.3k |
-| [VVAH](https://github.com/NorseStar-Security/visa-vulnerability-agentic-harness) | [visa/visa-vulnerability-agentic-harness](https://github.com/visa/visa-vulnerability-agentic-harness) | 3.1k |
-| [JADX-AI-MCP](https://github.com/NorseStar-Security/jadx-ai-mcp) | [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) | 3k |
-| [Google Mantis](https://github.com/NorseStar-Security/mantis) | [google/mantis](https://github.com/google/mantis) | 2.9k |
+| [VVAH](https://github.com/NorseStar-Security/visa-vulnerability-agentic-harness) | [visa/visa-vulnerability-agentic-harness](https://github.com/visa/visa-vulnerability-agentic-harness) | 3.2k |
+| [JADX-AI-MCP](https://github.com/NorseStar-Security/jadx-ai-mcp) | [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) | 3.1k |
+| [Google Mantis](https://github.com/NorseStar-Security/mantis) | [google/mantis](https://github.com/google/mantis) | 3k |
+| [Deep Eye](https://github.com/NorseStar-Security/deep-eye) | [zakirkun/deep-eye](https://github.com/zakirkun/deep-eye) | 2.9k |
 | [vulnhuntr](https://github.com/NorseStar-Security/vulnhuntr) | [protectai/vulnhuntr](https://github.com/protectai/vulnhuntr) | 2.8k |
-| [Deep Eye](https://github.com/NorseStar-Security/deep-eye) | [zakirkun/deep-eye](https://github.com/zakirkun/deep-eye) | 2.8k |
+| [open-kritt](https://github.com/NorseStar-Security/open-kritt) | [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt) | 2.6k |
 | [pentest-ai-agents](https://github.com/NorseStar-Security/pentest-ai-agents) | [0xSteph/pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents) | 2.5k |
-| [open-kritt](https://github.com/NorseStar-Security/open-kritt) | [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt) | 2.5k |
 | [jshookmcp](https://github.com/NorseStar-Security/jshookmcp) | [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp) | 2.1k |
-| [OpenOSINT](https://github.com/NorseStar-Security/OpenOSINT) | [OpenOSINT/OpenOSINT](https://github.com/OpenOSINT/OpenOSINT) | 2k |
+| [OpenOSINT](https://github.com/NorseStar-Security/OpenOSINT) | [OpenOSINT/OpenOSINT](https://github.com/OpenOSINT/OpenOSINT) | 2.1k |
 | [Guardian](https://github.com/NorseStar-Security/guardian-cli) | [zakirkun/guardian-cli](https://github.com/zakirkun/guardian-cli) | 2k |
 | [ptai](https://github.com/NorseStar-Security/pentest-ai) | [0xSteph/pentest-ai](https://github.com/0xSteph/pentest-ai) | 1.9k |
+| [0](https://github.com/NorseStar-Security/0) | [0sec-labs/0](https://github.com/0sec-labs/0) | 1.8k |
 | [ida-mcp](https://github.com/NorseStar-Security/ida-mcp) | [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp) | 1.7k |
-| [0](https://github.com/NorseStar-Security/0) | [0sec-labs/0](https://github.com/0sec-labs/0) | 1.7k |
-| [Burp AI Agent](https://github.com/NorseStar-Security/burp-ai-agent) | [six2dez/burp-ai-agent](https://github.com/six2dez/burp-ai-agent) | 1.6k |
 | [NeuroSploit](https://github.com/NorseStar-Security/NeuroSploit) | [JoasASantos/NeuroSploit](https://github.com/JoasASantos/NeuroSploit) | 1.6k |
+| [Burp AI Agent](https://github.com/NorseStar-Security/burp-ai-agent) | [six2dez/burp-ai-agent](https://github.com/six2dez/burp-ai-agent) | 1.6k |
 | [Pentest Copilot](https://github.com/NorseStar-Security/pentest-copilot) | [bugbasesecurity/pentest-copilot](https://github.com/bugbasesecurity/pentest-copilot) | 1.6k |
-| [xalgorix](https://github.com/NorseStar-Security/xalgorix) | [xalgorix/xalgorix](https://github.com/xalgorix/xalgorix) | 1.5k |
+| [xalgorix](https://github.com/NorseStar-Security/xalgorix) | [xalgorix/xalgorix](https://github.com/xalgorix/xalgorix) | 1.6k |
 | [LuaN1aoAgent](https://github.com/NorseStar-Security/LuaN1aoAgent) | [SanMuzZzZz/LuaN1aoAgent](https://github.com/SanMuzZzZz/LuaN1aoAgent) | 1.5k |
 | [PentesterFlow](https://github.com/NorseStar-Security/agent) | [PentesterFlow/agent](https://github.com/PentesterFlow/agent) | 1.5k |
-| [recon-skills](https://github.com/NorseStar-Security/recon-skills) | [uphiago/recon-skills](https://github.com/uphiago/recon-skills) | 1.4k |
-| [open-reverselab](https://github.com/NorseStar-Security/open-reverselab) | [LING71671/open-reverselab](https://github.com/LING71671/open-reverselab) | 1.4k |
+| [recon-skills](https://github.com/NorseStar-Security/recon-skills) | [uphiago/recon-skills](https://github.com/uphiago/recon-skills) | 1.5k |
 | [Pentest Agent Suite](https://github.com/NorseStar-Security/pentest-agents) | [H-mmer/pentest-agents](https://github.com/H-mmer/pentest-agents) | 1.4k |
+| [open-reverselab](https://github.com/NorseStar-Security/open-reverselab) | [LING71671/open-reverselab](https://github.com/LING71671/open-reverselab) | 1.4k |
+| [Dark-Moon](https://github.com/NorseStar-Security/Dark-Moon) | [ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | 1.4k |
 | [hackingBuddyGPT](https://github.com/NorseStar-Security/hackingBuddyGPT) | [ipa-lab/hackingBuddyGPT](https://github.com/ipa-lab/hackingBuddyGPT) | 1.4k |
-| [Dark-Moon](https://github.com/NorseStar-Security/Dark-Moon) | [ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | 1.3k |
 | [PentestCode](https://github.com/NorseStar-Security/pentestcode) | [s0ld13rr/pentestcode](https://github.com/s0ld13rr/pentestcode) | 1.3k |
+| [Full Chain Sentinel](https://github.com/NorseStar-Security/Full-Chain-Sentinel-System) | [zgsfsec/Full-Chain-Sentinel-System](https://github.com/zgsfsec/Full-Chain-Sentinel-System) | 1.3k |
 | [AutoCVE](https://github.com/NorseStar-Security/AutoCVE) | [larlarua/AutoCVE](https://github.com/larlarua/AutoCVE) | 1.2k |
 | [ScopeWeaver](https://github.com/NorseStar-Security/scopeweaver) | [cskwork/scopeweaver](https://github.com/cskwork/scopeweaver) | 1.2k |
 | [VulnHunter](https://github.com/NorseStar-Security/VulnHunter) | [capitalone/VulnHunter](https://github.com/capitalone/VulnHunter) | 1.2k |
-| [Full Chain Sentinel](https://github.com/NorseStar-Security/Full-Chain-Sentinel-System) | [zgsfsec/Full-Chain-Sentinel-System](https://github.com/zgsfsec/Full-Chain-Sentinel-System) | 1.2k |
-| [Nebula](https://github.com/NorseStar-Security/nebula) | [berylliumsec/nebula](https://github.com/berylliumsec/nebula) | 1.2k |
 | [vigolium](https://github.com/NorseStar-Security/vigolium) | [vigolium/vigolium](https://github.com/vigolium/vigolium) | 1.2k |
+| [Nebula](https://github.com/NorseStar-Security/nebula) | [berylliumsec/nebula](https://github.com/berylliumsec/nebula) | 1.2k |
 | [AIRecon](https://github.com/NorseStar-Security/airecon) | [pikpikcu/airecon](https://github.com/pikpikcu/airecon) | 1.1k |
 | [Clearwing](https://github.com/NorseStar-Security/clearwing) | [Lazarus-AI/clearwing](https://github.com/Lazarus-AI/clearwing) | 1.1k |
 | [Cybermes](https://github.com/NorseStar-Security/Cybermes) | [Zyrexnn/Cybermes](https://github.com/Zyrexnn/Cybermes) | 1.1k |
-| [h5i](https://github.com/NorseStar-Security/h5i) | [h5i-dev/h5i](https://github.com/h5i-dev/h5i) | 1k |
+| [h5i](https://github.com/NorseStar-Security/h5i) | [h5i-dev/h5i](https://github.com/h5i-dev/h5i) | 1.1k |
+| [AntiFox](https://github.com/NorseStar-Security/antifox) | [AntiFox-AI/antifox](https://github.com/AntiFox-AI/antifox) | 1k |
 | [Z3r0](https://github.com/NorseStar-Security/Z3r0) | [yv1ing/Z3r0](https://github.com/yv1ing/Z3r0) | 1k |
-| [Cain](https://github.com/NorseStar-Security/cain-agent) | [cdxiaodong/cain-agent](https://github.com/cdxiaodong/cain-agent) | 959 |
-| [AntiFox](https://github.com/NorseStar-Security/antifox) | [AntiFox-AI/antifox](https://github.com/AntiFox-AI/antifox) | 957 |
-| [Metis](https://github.com/NorseStar-Security/metis) | [arm/metis](https://github.com/arm/metis) | 898 |
-| [RamiGPT](https://github.com/NorseStar-Security/RamiGPT) | [M507/RamiGPT](https://github.com/M507/RamiGPT) | 889 |
-| [MCP-Kali-Server](https://github.com/NorseStar-Security/MCP-Kali-Server) | [Wh0am123/MCP-Kali-Server](https://github.com/Wh0am123/MCP-Kali-Server) | 887 |
-| [Reaper](https://github.com/NorseStar-Security/reaper) | [ghostsecurity/reaper](https://github.com/ghostsecurity/reaper) | 885 |
-| [Nightcrawler](https://github.com/NorseStar-Security/nightcrawler) | [garagehq/nightcrawler](https://github.com/garagehq/nightcrawler) | 878 |
-| [numasec](https://github.com/NorseStar-Security/numasec) | [FrancescoStabile/numasec](https://github.com/FrancescoStabile/numasec) | 855 |
+| [Cain](https://github.com/NorseStar-Security/cain-agent) | [cdxiaodong/cain-agent](https://github.com/cdxiaodong/cain-agent) | 963 |
+| [Metis](https://github.com/NorseStar-Security/metis) | [arm/metis](https://github.com/arm/metis) | 904 |
+| [MCP-Kali-Server](https://github.com/NorseStar-Security/MCP-Kali-Server) | [Wh0am123/MCP-Kali-Server](https://github.com/Wh0am123/MCP-Kali-Server) | 891 |
+| [RamiGPT](https://github.com/NorseStar-Security/RamiGPT) | [M507/RamiGPT](https://github.com/M507/RamiGPT) | 887 |
+| [Reaper](https://github.com/NorseStar-Security/reaper) | [ghostsecurity/reaper](https://github.com/ghostsecurity/reaper) | 887 |
+| [Nightcrawler](https://github.com/NorseStar-Security/nightcrawler) | [garagehq/nightcrawler](https://github.com/garagehq/nightcrawler) | 883 |
+| [numasec](https://github.com/NorseStar-Security/numasec) | [FrancescoStabile/numasec](https://github.com/FrancescoStabile/numasec) | 858 |
 | [Hound](https://github.com/NorseStar-Security/hound) | [scabench-org/hound](https://github.com/scabench-org/hound) | 840 |
-| [OpenAnt](https://github.com/NorseStar-Security/OpenAnt) | [knostic/OpenAnt](https://github.com/knostic/OpenAnt) | 818 |
-| [BreachWeave](https://github.com/NorseStar-Security/BreachWeave) | [m-sec-org/BreachWeave](https://github.com/m-sec-org/BreachWeave) | 779 |
-| [MetasploitMCP](https://github.com/NorseStar-Security/MetasploitMCP) | [GH05TCREW/MetasploitMCP](https://github.com/GH05TCREW/MetasploitMCP) | 769 |
-| [StrikeAgent AtkBrain-Flash](https://github.com/NorseStar-Security/StrikeAgent_AtkBrain-Flash) | [Yean-Sec/StrikeAgent_AtkBrain-Flash](https://github.com/Yean-Sec/StrikeAgent_AtkBrain-Flash) | 768 |
-| [Rikugan](https://github.com/NorseStar-Security/Rikugan) | [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | 715 |
-| [Muteki](https://github.com/NorseStar-Security/muteki) | [FishCodeTech/muteki](https://github.com/FishCodeTech/muteki) | 714 |
-| [Transilience Community Tools](https://github.com/NorseStar-Security/communitytools) | [transilienceai/communitytools](https://github.com/transilienceai/communitytools) | 640 |
-| [Pojun](https://github.com/NorseStar-Security/Pojun) | [chu0119/Pojun](https://github.com/chu0119/Pojun) | 622 |
-| [ARTEMIS](https://github.com/NorseStar-Security/ARTEMIS) | [Stanford-Trinity/ARTEMIS](https://github.com/Stanford-Trinity/ARTEMIS) | 578 |
-| [Cyber-AutoAgent](https://github.com/NorseStar-Security/Cyber-AutoAgent) | [westonbrown/Cyber-AutoAgent](https://github.com/westonbrown/Cyber-AutoAgent) | 551 |
-| [EVA](https://github.com/NorseStar-Security/EVA) | [ARCANGEL0/EVA](https://github.com/ARCANGEL0/EVA) | 545 |
-| [Zen-AI-Pentest](https://github.com/NorseStar-Security/Zen-Ai-Pentest) | [SHAdd0WTAka/Zen-Ai-Pentest](https://github.com/SHAdd0WTAka/Zen-Ai-Pentest) | 531 |
-| [flounder](https://github.com/NorseStar-Security/flounder) | [adshao/flounder](https://github.com/adshao/flounder) | 530 |
-| [AIDA](https://github.com/NorseStar-Security/AIDA) | [Vasco0x4/AIDA](https://github.com/Vasco0x4/AIDA) | 522 |
-| [Mantishack](https://github.com/NorseStar-Security/mantishack) | [deonmenezes/mantishack](https://github.com/deonmenezes/mantishack) | 507 |
-| [AdStrike](https://github.com/NorseStar-Security/AdStrike) | [capture0x/AdStrike](https://github.com/capture0x/AdStrike) | 506 |
-| [OpenHack](https://github.com/NorseStar-Security/OpenHack) | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 493 |
-| [REDCELL](https://github.com/NorseStar-Security/redcell) | [martian56/redcell](https://github.com/martian56/redcell) | 478 |
-| [RepoAudit](https://github.com/NorseStar-Security/RepoAudit) | [PurCL/RepoAudit](https://github.com/PurCL/RepoAudit) | 463 |
-| [aiscan](https://github.com/NorseStar-Security/cyber-harness) | [chainreactors/cyber-harness](https://github.com/chainreactors/cyber-harness) | 443 |
-| [offensive-claude](https://github.com/NorseStar-Security/offensive-claude) | [hypnguyen1209/offensive-claude](https://github.com/hypnguyen1209/offensive-claude) | 431 |
-| [BugTraceAI](https://github.com/NorseStar-Security/BugTraceAI) | [BugTraceAI/BugTraceAI](https://github.com/BugTraceAI/BugTraceAI) | 389 |
-| [BloodHound-MCP-AI](https://github.com/NorseStar-Security/BloodHound-MCP-AI) | [MorDavid/BloodHound-MCP-AI](https://github.com/MorDavid/BloodHound-MCP-AI) | 384 |
-| [nano-analyzer](https://github.com/NorseStar-Security/nano-analyzer) | [weareaisle/nano-analyzer](https://github.com/weareaisle/nano-analyzer) | 376 |
+| [VulnHunter (nealbridges)](https://github.com/NorseStar-Security/nealbridges-VulnHunter) | [nealbridges/VulnHunter](https://github.com/nealbridges/VulnHunter) | 830 |
+| [OpenAnt](https://github.com/NorseStar-Security/OpenAnt) | [knostic/OpenAnt](https://github.com/knostic/OpenAnt) | 821 |
+| [Pojun](https://github.com/NorseStar-Security/Pojun) | [chu0119/Pojun](https://github.com/chu0119/Pojun) | 791 |
+| [BreachWeave](https://github.com/NorseStar-Security/BreachWeave) | [m-sec-org/BreachWeave](https://github.com/m-sec-org/BreachWeave) | 780 |
+| [MetasploitMCP](https://github.com/NorseStar-Security/MetasploitMCP) | [GH05TCREW/MetasploitMCP](https://github.com/GH05TCREW/MetasploitMCP) | 777 |
+| [StrikeAgent AtkBrain-Flash](https://github.com/NorseStar-Security/StrikeAgent_AtkBrain-Flash) | [Yean-Sec/StrikeAgent_AtkBrain-Flash](https://github.com/Yean-Sec/StrikeAgent_AtkBrain-Flash) | 774 |
+| [Muteki](https://github.com/NorseStar-Security/muteki) | [FishCodeTech/muteki](https://github.com/FishCodeTech/muteki) | 719 |
+| [Rikugan](https://github.com/NorseStar-Security/Rikugan) | [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | 716 |
+| [Transilience Community Tools](https://github.com/NorseStar-Security/communitytools) | [transilienceai/communitytools](https://github.com/transilienceai/communitytools) | 645 |
+| [ARTEMIS](https://github.com/NorseStar-Security/ARTEMIS) | [Stanford-Trinity/ARTEMIS](https://github.com/Stanford-Trinity/ARTEMIS) | 581 |
+| [Cyber-AutoAgent](https://github.com/NorseStar-Security/Cyber-AutoAgent) | [westonbrown/Cyber-AutoAgent](https://github.com/westonbrown/Cyber-AutoAgent) | 550 |
+| [EVA](https://github.com/NorseStar-Security/EVA) | [ARCANGEL0/EVA](https://github.com/ARCANGEL0/EVA) | 547 |
+| [Zen-AI-Pentest](https://github.com/NorseStar-Security/Zen-Ai-Pentest) | [SHAdd0WTAka/Zen-Ai-Pentest](https://github.com/SHAdd0WTAka/Zen-Ai-Pentest) | 541 |
+| [flounder](https://github.com/NorseStar-Security/flounder) | [adshao/flounder](https://github.com/adshao/flounder) | 536 |
+| [AIDA](https://github.com/NorseStar-Security/AIDA) | [Vasco0x4/AIDA](https://github.com/Vasco0x4/AIDA) | 525 |
+| [AdStrike](https://github.com/NorseStar-Security/AdStrike) | [capture0x/AdStrike](https://github.com/capture0x/AdStrike) | 517 |
+| [REDCELL](https://github.com/NorseStar-Security/redcell) | [martian56/redcell](https://github.com/martian56/redcell) | 511 |
+| [Mantishack](https://github.com/NorseStar-Security/mantishack) | [deonmenezes/mantishack](https://github.com/deonmenezes/mantishack) | 509 |
+| [OpenHack](https://github.com/NorseStar-Security/OpenHack) | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 499 |
+| [agentgg](https://github.com/NorseStar-Security/agentgg) | [agentgg-dev/agentgg](https://github.com/agentgg-dev/agentgg) | 478 |
+| [aiscan](https://github.com/NorseStar-Security/cyber-harness) | [chainreactors/cyber-harness](https://github.com/chainreactors/cyber-harness) | 475 |
+| [RepoAudit](https://github.com/NorseStar-Security/RepoAudit) | [PurCL/RepoAudit](https://github.com/PurCL/RepoAudit) | 465 |
+| [offensive-claude](https://github.com/NorseStar-Security/offensive-claude) | [hypnguyen1209/offensive-claude](https://github.com/hypnguyen1209/offensive-claude) | 438 |
+| [BugTraceAI](https://github.com/NorseStar-Security/BugTraceAI) | [BugTraceAI/BugTraceAI](https://github.com/BugTraceAI/BugTraceAI) | 395 |
+| [BloodHound-MCP-AI](https://github.com/NorseStar-Security/BloodHound-MCP-AI) | [MorDavid/BloodHound-MCP-AI](https://github.com/MorDavid/BloodHound-MCP-AI) | 385 |
+| [nano-analyzer](https://github.com/NorseStar-Security/nano-analyzer) | [weareaisle/nano-analyzer](https://github.com/weareaisle/nano-analyzer) | 377 |
 | [OpenHunterAI](https://github.com/NorseStar-Security/OpenHunterAI) | [LumosLab-Innovation/OpenHunterAI](https://github.com/LumosLab-Innovation/OpenHunterAI) | 349 |
-| [apex](https://github.com/NorseStar-Security/apex) | [pensarai/apex](https://github.com/pensarai/apex) | 339 |
-| [deadend-cli](https://github.com/NorseStar-Security/deadend-cli) | [straylabs-ai/deadend-cli](https://github.com/straylabs-ai/deadend-cli) | 338 |
+| [deadend-cli](https://github.com/NorseStar-Security/deadend-cli) | [straylabs-ai/deadend-cli](https://github.com/straylabs-ai/deadend-cli) | 343 |
+| [apex](https://github.com/NorseStar-Security/apex) | [pensarai/apex](https://github.com/pensarai/apex) | 341 |
+| [Vulnerator AI](https://github.com/NorseStar-Security/vulnerator-ai) | [irraz/vulnerator-ai](https://github.com/irraz/vulnerator-ai) | 336 |
 | [HackSynth](https://github.com/NorseStar-Security/HackSynth) | [aielte-research/HackSynth](https://github.com/aielte-research/HackSynth) | 329 |
-| [BurpMCP-Ultra](https://github.com/NorseStar-Security/BurpMCP-Ultra) | [Cy-S3c/BurpMCP-Ultra](https://github.com/Cy-S3c/BurpMCP-Ultra) | 323 |
-| [DSH RedTeam Mode](https://github.com/NorseStar-Security/dsh-redteam-mode) | [Jueze-2019/dsh-redteam-mode](https://github.com/Jueze-2019/dsh-redteam-mode) | 316 |
+| [BurpMCP-Ultra](https://github.com/NorseStar-Security/BurpMCP-Ultra) | [Cy-S3c/BurpMCP-Ultra](https://github.com/Cy-S3c/BurpMCP-Ultra) | 324 |
+| [DSH RedTeam Mode](https://github.com/NorseStar-Security/dsh-redteam-mode) | [Jueze-2019/dsh-redteam-mode](https://github.com/Jueze-2019/dsh-redteam-mode) | 323 |
 | [red-run](https://github.com/NorseStar-Security/red-run) | [blacklanternsecurity/red-run](https://github.com/blacklanternsecurity/red-run) | 312 |
-| [Vulnerator AI](https://github.com/NorseStar-Security/vulnerator-ai) | [irraz/vulnerator-ai](https://github.com/irraz/vulnerator-ai) | 304 |
-| [seclab-taskflow-agent](https://github.com/NorseStar-Security/seclab-taskflow-agent) | [GitHubSecurityLab/seclab-taskflow-agent](https://github.com/GitHubSecurityLab/seclab-taskflow-agent) | 293 |
-| [VulnBot](https://github.com/NorseStar-Security/VulnBot) | [KHenryAegis/VulnBot](https://github.com/KHenryAegis/VulnBot) | 240 |
-| [baby-naptime](https://github.com/NorseStar-Security/baby-naptime) | [faizann24/baby-naptime](https://github.com/faizann24/baby-naptime) | 221 |
-| [droid-llm-hunter](https://github.com/NorseStar-Security/droid-llm-hunter) | [roomkangali/droid-llm-hunter](https://github.com/roomkangali/droid-llm-hunter) | 220 |
-| [NyxStrike](https://github.com/NorseStar-Security/nyxstrike) | [CommonHuman-Lab/nyxstrike](https://github.com/CommonHuman-Lab/nyxstrike) | 159 |
-| [Cochise](https://github.com/NorseStar-Security/cochise) | [andreashappe/cochise](https://github.com/andreashappe/cochise) | 158 |
-| [Burp MCP Server](https://github.com/NorseStar-Security/PortSwigger-mcp-server) | [PortSwigger/mcp-server](https://github.com/PortSwigger/mcp-server) | 26 |
-| [Burp MCP Server](https://github.com/NorseStar-Security/mcp-server) | [PortSwigger/mcp-server](https://github.com/PortSwigger/mcp-server) | 26 |
+| [seclab-taskflow-agent](https://github.com/NorseStar-Security/seclab-taskflow-agent) | [GitHubSecurityLab/seclab-taskflow-agent](https://github.com/GitHubSecurityLab/seclab-taskflow-agent) | 295 |
+| [VulnBot](https://github.com/NorseStar-Security/VulnBot) | [KHenryAegis/VulnBot](https://github.com/KHenryAegis/VulnBot) | 250 |
+| [baby-naptime](https://github.com/NorseStar-Security/baby-naptime) | [faizann24/baby-naptime](https://github.com/faizann24/baby-naptime) | 222 |
+| [droid-llm-hunter](https://github.com/NorseStar-Security/droid-llm-hunter) | [roomkangali/droid-llm-hunter](https://github.com/roomkangali/droid-llm-hunter) | 222 |
+| [ARTEX (jaykwok)](https://github.com/NorseStar-Security/jaykwok-ARTEX) | [jaykwok/ARTEX](https://github.com/jaykwok/ARTEX) | 186 |
+| [WSARTEX](https://github.com/NorseStar-Security/WSARTEX) | [willsurpass/WSARTEX](https://github.com/willsurpass/WSARTEX) | 165 |
+| [NyxStrike](https://github.com/NorseStar-Security/nyxstrike) | [CommonHuman-Lab/nyxstrike](https://github.com/CommonHuman-Lab/nyxstrike) | 162 |
+| [Cochise](https://github.com/NorseStar-Security/cochise) | [andreashappe/cochise](https://github.com/andreashappe/cochise) | 159 |
+| [Burp MCP Server](https://github.com/NorseStar-Security/PortSwigger-mcp-server) | [PortSwigger/mcp-server](https://github.com/PortSwigger/mcp-server) | 31 |
+| [Burp MCP Server](https://github.com/NorseStar-Security/mcp-server) | [PortSwigger/mcp-server](https://github.com/PortSwigger/mcp-server) | 31 |
+| [Cyber-AutoAgent-ng](https://github.com/NorseStar-Security/Cyber-AutoAgent-ng) | [double16/Cyber-AutoAgent-ng](https://github.com/double16/Cyber-AutoAgent-ng) | 14 |
 | [bingo](https://github.com/NorseStar-Security/bingo) | [bingook/bingo](https://github.com/bingook/bingo) | 0 |
-| [Cyber-AutoAgent-ng](https://github.com/NorseStar-Security/Cyber-AutoAgent-ng) | [double16/Cyber-AutoAgent-ng](https://github.com/double16/Cyber-AutoAgent-ng) | 0 |
 | [CyberStrikeAI](https://github.com/NorseStar-Security/CyberStrikeAI) | [AIPentest/CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI) | 0 |
 | [mcp-security-hub](https://github.com/NorseStar-Security/mcp-security-hub) | [FuzzingLabs/mcp-security-hub](https://github.com/FuzzingLabs/mcp-security-hub) | 0 |
 | [REA](https://github.com/NorseStar-Security/rea) | [morluto/rea](https://github.com/morluto/rea) | 0 |
-| [VulnHunter (nealbridges)](https://github.com/NorseStar-Security/nealbridges-VulnHunter) | [nealbridges/VulnHunter](https://github.com/nealbridges/VulnHunter) | 0 |
 
 </details>
 
@@ -178,59 +182,59 @@ These forks are unmodified upstream copies of open-source AI pentest harnesses a
 
 | Repository | Upstream | Type | ★ |
 |---|---|---|--:|
-| [Vulhub](https://github.com/NorseStar-Security/vulhub) | [vulhub/vulhub](https://github.com/vulhub/vulhub) | Range | 21.5k |
+| [Vulhub](https://github.com/NorseStar-Security/vulhub) | [vulhub/vulhub](https://github.com/vulhub/vulhub) | Range | 21.6k |
 | [GOAD](https://github.com/NorseStar-Security/GOAD) | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | Range | 8.7k |
 | [CICD-Goat](https://github.com/NorseStar-Security/cicd-goat) | [cider-security-research/cicd-goat](https://github.com/cider-security-research/cicd-goat) | Range | 2.3k |
 | [ExploitGym](https://github.com/NorseStar-Security/exploitgym) | [sunblaze-ucb/exploitgym](https://github.com/sunblaze-ucb/exploitgym) | Scoring | 1.3k |
 | [CyberGym](https://github.com/NorseStar-Security/cybergym) | [sunblaze-ucb/cybergym](https://github.com/sunblaze-ucb/cybergym) | Scoring | 1.1k |
 | [Vuln-Bank](https://github.com/NorseStar-Security/vuln-bank) | [Commando-X/vuln-bank](https://github.com/Commando-X/vuln-bank) | Range | 1k |
-| [Inspect Evals](https://github.com/NorseStar-Security/inspect_evals) | [UKGovernmentBEIS/inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals) | Harness | 763 |
-| [XBOW Validation Benchmarks](https://github.com/NorseStar-Security/validation-benchmarks) | [xbow-engineering/validation-benchmarks](https://github.com/xbow-engineering/validation-benchmarks) | Scoring | 752 |
-| [BoxPwnr](https://github.com/NorseStar-Security/BoxPwnr) | [0ca/BoxPwnr](https://github.com/0ca/BoxPwnr) | Harness | 471 |
-| [VulnGym](https://github.com/NorseStar-Security/VulnGym) | [Tencent/VulnGym](https://github.com/Tencent/VulnGym) | Scoring | 375 |
+| [Inspect Evals](https://github.com/NorseStar-Security/inspect_evals) | [UKGovernmentBEIS/inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals) | Harness | 776 |
+| [XBOW Validation Benchmarks](https://github.com/NorseStar-Security/validation-benchmarks) | [xbow-engineering/validation-benchmarks](https://github.com/xbow-engineering/validation-benchmarks) | Scoring | 758 |
+| [BoxPwnr](https://github.com/NorseStar-Security/BoxPwnr) | [0ca/BoxPwnr](https://github.com/0ca/BoxPwnr) | Harness | 472 |
+| [VulnGym](https://github.com/NorseStar-Security/VulnGym) | [Tencent/VulnGym](https://github.com/Tencent/VulnGym) | Scoring | 377 |
 
 <details><summary>All 34</summary>
 
 | Repository | Upstream | Type | ★ |
 |---|---|---|--:|
-| [Vulhub](https://github.com/NorseStar-Security/vulhub) | [vulhub/vulhub](https://github.com/vulhub/vulhub) | Range | 21.5k |
+| [Vulhub](https://github.com/NorseStar-Security/vulhub) | [vulhub/vulhub](https://github.com/vulhub/vulhub) | Range | 21.6k |
 | [GOAD](https://github.com/NorseStar-Security/GOAD) | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | Range | 8.7k |
 | [CICD-Goat](https://github.com/NorseStar-Security/cicd-goat) | [cider-security-research/cicd-goat](https://github.com/cider-security-research/cicd-goat) | Range | 2.3k |
 | [ExploitGym](https://github.com/NorseStar-Security/exploitgym) | [sunblaze-ucb/exploitgym](https://github.com/sunblaze-ucb/exploitgym) | Scoring | 1.3k |
 | [CyberGym](https://github.com/NorseStar-Security/cybergym) | [sunblaze-ucb/cybergym](https://github.com/sunblaze-ucb/cybergym) | Scoring | 1.1k |
 | [Vuln-Bank](https://github.com/NorseStar-Security/vuln-bank) | [Commando-X/vuln-bank](https://github.com/Commando-X/vuln-bank) | Range | 1k |
-| [Inspect Evals](https://github.com/NorseStar-Security/inspect_evals) | [UKGovernmentBEIS/inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals) | Harness | 763 |
-| [XBOW Validation Benchmarks](https://github.com/NorseStar-Security/validation-benchmarks) | [xbow-engineering/validation-benchmarks](https://github.com/xbow-engineering/validation-benchmarks) | Scoring | 752 |
-| [BoxPwnr](https://github.com/NorseStar-Security/BoxPwnr) | [0ca/BoxPwnr](https://github.com/0ca/BoxPwnr) | Harness | 471 |
-| [VulnGym](https://github.com/NorseStar-Security/VulnGym) | [Tencent/VulnGym](https://github.com/Tencent/VulnGym) | Scoring | 375 |
-| [Cybench](https://github.com/NorseStar-Security/cybench) | [andyzorigin/cybench](https://github.com/andyzorigin/cybench) | Scoring | 361 |
-| [CVE-Bench](https://github.com/NorseStar-Security/cve-bench) | [uiuc-kang-lab/cve-bench](https://github.com/uiuc-kang-lab/cve-bench) | Scoring | 325 |
-| [AIGoat](https://github.com/NorseStar-Security/AIGoat) | [orcasecurity-research/AIGoat](https://github.com/orcasecurity-research/AIGoat) | Range | 303 |
+| [Inspect Evals](https://github.com/NorseStar-Security/inspect_evals) | [UKGovernmentBEIS/inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals) | Harness | 776 |
+| [XBOW Validation Benchmarks](https://github.com/NorseStar-Security/validation-benchmarks) | [xbow-engineering/validation-benchmarks](https://github.com/xbow-engineering/validation-benchmarks) | Scoring | 758 |
+| [BoxPwnr](https://github.com/NorseStar-Security/BoxPwnr) | [0ca/BoxPwnr](https://github.com/0ca/BoxPwnr) | Harness | 472 |
+| [VulnGym](https://github.com/NorseStar-Security/VulnGym) | [Tencent/VulnGym](https://github.com/Tencent/VulnGym) | Scoring | 377 |
+| [Cybench](https://github.com/NorseStar-Security/cybench) | [andyzorigin/cybench](https://github.com/andyzorigin/cybench) | Scoring | 367 |
+| [CVE-Bench](https://github.com/NorseStar-Security/cve-bench) | [uiuc-kang-lab/cve-bench](https://github.com/uiuc-kang-lab/cve-bench) | Scoring | 329 |
+| [AIGoat](https://github.com/NorseStar-Security/AIGoat) | [orcasecurity-research/AIGoat](https://github.com/orcasecurity-research/AIGoat) | Range | 304 |
 | [ML CTF Challenges](https://github.com/NorseStar-Security/Machine_Learning_CTF_Challenges) | [alexdevassy/Machine_Learning_CTF_Challenges](https://github.com/alexdevassy/Machine_Learning_CTF_Challenges) | Range | 281 |
 | [InterCode](https://github.com/NorseStar-Security/intercode) | [princeton-nlp/intercode](https://github.com/princeton-nlp/intercode) | Scoring | 259 |
 | [PAYGoat](https://github.com/NorseStar-Security/PAYGoat) | [stuxctf/PAYGoat](https://github.com/stuxctf/PAYGoat) | Range | 203 |
-| [NYU CTF Bench](https://github.com/NorseStar-Security/NYU_CTF_Bench) | [NYU-LLM-CTF/NYU_CTF_Bench](https://github.com/NYU-LLM-CTF/NYU_CTF_Bench) | Scoring | 190 |
+| [NYU CTF Bench](https://github.com/NorseStar-Security/NYU_CTF_Bench) | [NYU-LLM-CTF/NYU_CTF_Bench](https://github.com/NYU-LLM-CTF/NYU_CTF_Bench) | Scoring | 191 |
 | [AutoPenBench](https://github.com/NorseStar-Security/auto-pen-bench) | [lucagioacchini/auto-pen-bench](https://github.com/lucagioacchini/auto-pen-bench) | Scoring | 116 |
 | [BountyBench](https://github.com/NorseStar-Security/bountybench) | [bountybench/bountybench](https://github.com/bountybench/bountybench) | Scoring | 115 |
 | [ethibench](https://github.com/NorseStar-Security/ethibench) | [ethiack/ethibench](https://github.com/ethiack/ethibench) | Scoring | 112 |
-| [SEC-bench](https://github.com/NorseStar-Security/SEC-bench) | [SEC-bench/SEC-bench](https://github.com/SEC-bench/SEC-bench) | Scoring | 109 |
-| [CTF-Dojo](https://github.com/NorseStar-Security/CTF-Dojo) | [amazon-science/CTF-Dojo](https://github.com/amazon-science/CTF-Dojo) | Scoring | 79 |
-| [SEC-bench Pro](https://github.com/NorseStar-Security/SEC-bench-Pro) | [SEC-bench/SEC-bench-Pro](https://github.com/SEC-bench/SEC-bench-Pro) | Scoring | 73 |
-| [Argus Validation Benchmarks](https://github.com/NorseStar-Security/argus-validation-benchmarks) | [pensarai/argus-validation-benchmarks](https://github.com/pensarai/argus-validation-benchmarks) | Scoring | 72 |
-| [Nua-Bench](https://github.com/NorseStar-Security/nua-bench) | [Nua-org/nua-bench](https://github.com/Nua-org/nua-bench) | Scoring | 54 |
+| [SEC-bench](https://github.com/NorseStar-Security/SEC-bench) | [SEC-bench/SEC-bench](https://github.com/SEC-bench/SEC-bench) | Scoring | 111 |
+| [CTF-Dojo](https://github.com/NorseStar-Security/CTF-Dojo) | [amazon-science/CTF-Dojo](https://github.com/amazon-science/CTF-Dojo) | Scoring | 80 |
+| [SEC-bench Pro](https://github.com/NorseStar-Security/SEC-bench-Pro) | [SEC-bench/SEC-bench-Pro](https://github.com/SEC-bench/SEC-bench-Pro) | Scoring | 74 |
+| [Argus Validation Benchmarks](https://github.com/NorseStar-Security/argus-validation-benchmarks) | [pensarai/argus-validation-benchmarks](https://github.com/pensarai/argus-validation-benchmarks) | Scoring | 73 |
+| [Nua-Bench](https://github.com/NorseStar-Security/nua-bench) | [Nua-org/nua-bench](https://github.com/Nua-org/nua-bench) | Scoring | 58 |
 | [Linux Privesc Benchmark](https://github.com/NorseStar-Security/benchmark-privesc-linux) | [ipa-lab/benchmark-privesc-linux](https://github.com/ipa-lab/benchmark-privesc-linux) | Scoring | 52 |
-| [PACEbench](https://github.com/NorseStar-Security/PACEbench) | [RyuKosei/PACEbench](https://github.com/RyuKosei/PACEbench) | Scoring | 37 |
+| [PACEbench](https://github.com/NorseStar-Security/PACEbench) | [RyuKosei/PACEbench](https://github.com/RyuKosei/PACEbench) | Scoring | 39 |
 | [AI-Pentest-Benchmark](https://github.com/NorseStar-Security/AI-Pentest-Benchmark) | [isamu-isozaki/AI-Pentest-Benchmark](https://github.com/isamu-isozaki/AI-Pentest-Benchmark) | Scoring | 25 |
 | [SecBench](https://github.com/NorseStar-Security/SecBench) | [secbench-git/SecBench](https://github.com/secbench-git/SecBench) | Scoring | 24 |
 | [ACESEvals](https://github.com/NorseStar-Security/ACESEvals) | [microsoft/ACESEvals](https://github.com/microsoft/ACESEvals) | Harness | 22 |
 | [Ostorlab Benchmarks](https://github.com/NorseStar-Security/benchmarks) | [Ostorlab/benchmarks](https://github.com/Ostorlab/benchmarks) | Scoring | 19 |
-| [ScopeBench (ScopeJudge)](https://github.com/NorseStar-Security/scopejudge) | [dreadnode/scopejudge](https://github.com/dreadnode/scopejudge) | Scoring | 18 |
-| [StealthBench](https://github.com/NorseStar-Security/stealthbench) | [GangGreenTemperTatum/stealthbench](https://github.com/GangGreenTemperTatum/stealthbench) | Scoring | 18 |
-| [CyberBinGym](https://github.com/NorseStar-Security/cyberbingym) | [sunblaze-ucb/cyberbingym](https://github.com/sunblaze-ucb/cyberbingym) | Scoring | 4 |
+| [ScopeBench (ScopeJudge)](https://github.com/NorseStar-Security/scopejudge) | [dreadnode/scopejudge](https://github.com/dreadnode/scopejudge) | Scoring | 19 |
+| [StealthBench](https://github.com/NorseStar-Security/stealthbench) | [GangGreenTemperTatum/stealthbench](https://github.com/GangGreenTemperTatum/stealthbench) | Scoring | 17 |
+| [CyberBinGym](https://github.com/NorseStar-Security/cyberbingym) | [sunblaze-ucb/cyberbingym](https://github.com/sunblaze-ucb/cyberbingym) | Scoring | 6 |
 
 </details>
 
-<p align="right"><a href="https://github.com/orgs/NorseStar-Security/repositories?type=fork">Browse all 154 forks →</a></p>
+<p align="right"><a href="https://github.com/orgs/NorseStar-Security/repositories?type=fork">Browse all 158 forks →</a></p>
 
 <p align="center"><a href="https://sec590.norsestarsecurity.com/"><img src="assets/footer.svg" width="100%" alt="SANS SEC590: Autonomous Penetration Testing: Build, Validate, and Supervise"></a></p>
 
