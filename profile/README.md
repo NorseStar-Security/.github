@@ -30,7 +30,7 @@ Our student attack-harness project for SANS SEC590 explores how to build, valida
 
 These forks are unmodified upstream copies of open-source AI pentest harnesses and benchmarks, synced weekly. Code, credit, and licenses belong to the original authors. Follow each repository's upstream link for its source, documentation, and contribution process.
 
-**158** repositories · synced weekly from upstream · last sync 2026-12-08
+**158** repositories · synced weekly from upstream · last sync 2026-12-09
 
 #### Harnesses and tools · 124
 
