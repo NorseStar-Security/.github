@@ -30,7 +30,7 @@ Our student attack-harness project for SANS SEC590 explores how to build, valida
 
 These forks are unmodified upstream copies of open-source AI pentest harnesses and benchmarks, synced weekly. Code, credit, and licenses belong to the original authors. Follow each repository's upstream link for its source, documentation, and contribution process.
 
-**164** repositories · synced weekly from upstream · last sync 2026-12-14
+**164** repositories · synced weekly from upstream · last sync 2026-12-15
 
 #### Harnesses and tools · 130
 
@@ -246,7 +246,7 @@ These forks are unmodified upstream copies of open-source AI pentest harnesses a
 
 <div align="center">
 
-NorseStar Security is a fictional company, the cyber range for SANS SEC590: Autonomous Penetration Testing: Build, Validate, and Supervise, by Pedram Amini and Adrian Wood. The company is fiction. The course is real.
+NorseStar Security is a fictional company, the cyber range for SANS SEC590: Autonomous Penetration Testing: Build, Supervise, and Counter, by Pedram Amini and Adrian Wood. The company is fiction. The course is real.
 
 **[sec590.norsestarsecurity.com](https://sec590.norsestarsecurity.com/)**
 
