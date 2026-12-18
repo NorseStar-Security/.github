@@ -10,7 +10,7 @@ NorseStar Security pairs the Agentic Swarm Storm Observatory with an open-source
 
 <p align="center"><sub><a href="https://norsestarsecurity.com/">norsestarsecurity.com</a> · <a href="https://norsestarsecurity.com/map.html">Live Attacks</a> · <a href="https://norsestarsecurity.com/platform.html">Platform</a> · <a href="https://norsestarsecurity.com/company.html">Company</a> · <a href="https://norsestarsecurity.com/careers.html">Careers</a> · <a href="https://norsestarsecurity.com/contact.html">Contact</a></sub></p>
 
-Autonomous operations require inspectable tools. We maintain this collection so researchers can compare harnesses, examine benchmarks, and trace each project to its upstream source before choosing what to build, validate, and supervise.
+Autonomous operations require inspectable tools. We maintain this collection so researchers can compare harnesses, examine benchmarks, and trace each project to its upstream source, whether they plan to build on it, supervise it, or counter it.
 
 ## Djupleita: Seek Deeper
 
@@ -18,7 +18,7 @@ Autonomous operations require inspectable tools. We maintain this collection so 
 
 **Seek deeper. Prove the path.**
 
-Our student attack-harness project for SANS SEC590 explores how to build, validate, and supervise autonomous penetration testing. Created for the course by Pedram Amini and Adrian Wood. Early development.
+Our student attack-harness project for SANS SEC590 explores how to build and supervise autonomous penetration testing, and how to counter it. Created for the course by Pedram Amini and Adrian Wood. Early development.
 
 [Explore Djupleita](https://github.com/NorseStar-Security/djupleita)
 
@@ -242,7 +242,7 @@ These forks are unmodified upstream copies of open-source AI pentest harnesses a
 
 <p align="right"><a href="https://github.com/orgs/NorseStar-Security/repositories?type=fork">Browse all 164 forks →</a></p>
 
-<p align="center"><a href="https://sec590.norsestarsecurity.com/"><img src="assets/footer.svg" width="100%" alt="SANS SEC590: Autonomous Penetration Testing: Build, Validate, and Supervise"></a></p>
+<p align="center"><a href="https://sec590.norsestarsecurity.com/"><img src="assets/footer.svg" width="100%" alt="SANS SEC590: Autonomous Penetration Testing: Build, Supervise, and Counter"></a></p>
 
 <div align="center">
 
@@ -250,6 +250,6 @@ NorseStar Security is a fictional company, the cyber range for SANS SEC590: Auto
 
 **[sec590.norsestarsecurity.com](https://sec590.norsestarsecurity.com/)**
 
-<sub>© 2026 SANS SEC590: Autonomous Penetration Testing: Build, Validate, and Supervise · Pedram Amini &amp; Adrian Wood</sub>
+<sub>© 2026 SANS SEC590: Autonomous Penetration Testing: Build, Supervise, and Counter · Pedram Amini &amp; Adrian Wood</sub>
 
 </div>
